@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dunder Mifflin Shipment Tracker</title>
+<link rel="stylesheet" href="/style.css">
+<header><h1>Dunder Mifflin Shipment Tracker</h1><span id="live" role="status">Connecting…</span></header>
+<main>
+<nav id="filters" aria-label="Filter shipments"></nav>
+<section>
+  <form id="new">
+    <input name="customer" placeholder="Customer" required maxlength="60">
+    <input name="destination" placeholder="Destination" required maxlength="60">
+    <input name="reams" type="number" placeholder="Reams" required min="1" max="10000">
+    <button>Add shipment</button>
+  </form>
+  <input id="find" type="search" placeholder="Track by ID, customer or destination" aria-label="Track shipments">
+  <div id="list"></div>
+</section>
+<aside><h2>Live activity</h2><ul id="feed"></ul></aside>
+</main>
+<div id="toast" role="alert"></div>
+<script src="/app.js"></script>
