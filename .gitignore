@@ -1,0 +1,16 @@
+# Local Python environment and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local app data and secrets
+*.db
+*.sqlite
+*.sqlite3
+.env
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
